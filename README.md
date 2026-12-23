@@ -1,5 +1,7 @@
 # kilter-mcp
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-wmmg101-kilter-mcp-a08c53f7/badge.svg)](https://www.tensorblock.co/mcp/servers/github-wmmg101-kilter-mcp-a08c53f7)
+
 <!-- mcp-name: io.github.wmmg101/kilter-mcp -->
 
 An unofficial [MCP](https://modelcontextprotocol.io) server that lets your AI agent read and
